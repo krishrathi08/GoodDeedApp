@@ -91,6 +91,7 @@ The app is organized into key sections such as:
 4. Run the app on an emulator or physical device
 
 ---
+## Dependencies
 
 ## 💡 Final Note
 
