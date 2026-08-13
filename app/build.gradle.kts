@@ -90,7 +90,6 @@ dependencies {
     // Google Maps
     implementation("com.google.maps.android:maps-compose:4.3.3")
     implementation("com.google.android.gms:play-services-maps:18.2.0")
-    implementation(libs.androidx.room.ktx)
 
     // Test libraries
     testImplementation("junit:junit:4.13.2")
