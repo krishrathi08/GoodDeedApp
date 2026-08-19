@@ -1,4 +1,4 @@
-package com.yourpackage.signup
+package eu.tutorials.gooddeedproject.signup
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.*

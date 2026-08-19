@@ -16,7 +16,7 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.yourpackage.signup.SignUpScreen
+import eu.tutorials.gooddeedproject.signup.SignUpScreen
 import eu.tutorials.gooddeedproject.auth.AuthViewModel
 import eu.tutorials.gooddeedproject.home.MainScreen
 import eu.tutorials.gooddeedproject.organizer.MainOrganizerScreen
