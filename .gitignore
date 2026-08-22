@@ -24,3 +24,6 @@ key.properties
 .env
 .idea/
 app/.idea/
+
+# Firebase config (copy app/google-services.json.example)
+app/google-services.json
