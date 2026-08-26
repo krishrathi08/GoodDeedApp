@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -8,7 +10,7 @@ plugins {
 
 android {
     namespace = "eu.tutorials.gooddeedproject"
-    compileSdk = 35  // 🔥 set to stable (36 is preview, may cause issues)
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "eu.tutorials.gooddeedproject"
@@ -19,6 +21,12 @@ android {
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true
+
+        // Maps key comes from local.properties (MAPS_API_KEY), never from source
+        val localProps = Properties()
+        val localFile = rootProject.file("local.properties")
+        if (localFile.exists()) localFile.inputStream().use { localProps.load(it) }
+        manifestPlaceholders["MAPS_API_KEY"] = localProps.getProperty("MAPS_API_KEY", "")
     }
 
     buildTypes {
