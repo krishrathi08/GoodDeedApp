@@ -10,6 +10,7 @@ fun getLatLngForLocation(locationName: String): LatLng? {
         locationName.contains("DB City Mall", ignoreCase = true) -> LatLng(23.2330, 77.4301)
         locationName.contains("Arera Colony", ignoreCase = true) -> LatLng(23.2111, 77.4329)
         locationName.contains("Bhopal Railway Station", ignoreCase = true) -> LatLng(23.2672, 77.4129)
+        locationName.contains("Shahpura Park", ignoreCase = true) -> LatLng(23.2096, 77.4331)
         locationName.contains("Shahpura", ignoreCase = true) -> LatLng(23.1952, 77.4264)
         locationName.contains("Bharat Bhavan", ignoreCase = true) -> LatLng(23.2470, 77.3925)
         locationName.contains("T.T. Nagar Stadium", ignoreCase = true) -> LatLng(23.2383, 77.4011)
@@ -29,7 +30,6 @@ fun getLatLngForLocation(locationName: String): LatLng? {
         locationName.contains("Rural Bhopal Outskirts", ignoreCase = true) -> LatLng(23.1745, 77.3314)
         locationName.contains("Gauhar Mahal", ignoreCase = true) -> LatLng(23.2508, 77.3957)
         locationName.contains("Transport Nagar", ignoreCase = true) -> LatLng(23.2163, 77.4475)
-        locationName.contains("Shahpura Park", ignoreCase = true) -> LatLng(23.2096, 77.4331)
         locationName.contains("Red Cross Hospital", ignoreCase = true) -> LatLng(23.2400, 77.4182)
         locationName.contains("Rahat Bhopal Warehouse", ignoreCase = true) -> LatLng(23.2180, 77.4505)
 
