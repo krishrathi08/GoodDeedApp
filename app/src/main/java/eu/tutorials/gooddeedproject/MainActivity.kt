@@ -29,10 +29,6 @@ import eu.tutorials.gooddeedproject.signup.UserSignUpScreenStep1
 import eu.tutorials.gooddeedproject.signup.UserSignUpScreenStep2
 import eu.tutorials.gooddeedproject.ui.theme.GoodDeedProjectTheme
 
-enum class UserType {
-    USER, ORGANIZER, UNKNOWN, LOADING
-}
-
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
