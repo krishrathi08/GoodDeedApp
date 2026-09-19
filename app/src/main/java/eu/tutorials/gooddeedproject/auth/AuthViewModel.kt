@@ -23,7 +23,6 @@ import kotlinx.parcelize.Parcelize
 import android.util.Log
 import androidx.core.net.toUri
 import com.google.firebase.storage.ktx.storage
-import java.util.UUID
 
 // AuthState remains the same
 data class AuthState(
