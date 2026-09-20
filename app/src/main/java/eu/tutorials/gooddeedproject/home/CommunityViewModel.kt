@@ -115,7 +115,6 @@ class CommunityViewModel() : ViewModel() {
                     db.runBatch { batch ->
                         // Use FieldValue.increment to safely handle multiple likes at once
                         batch.update(postRef, "likes", newLikeCount)
-                        // TODO: You would also save which users liked which post here
                     }
 
                     // Return the updated state for the UI to show immediately
