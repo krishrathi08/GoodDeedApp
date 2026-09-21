@@ -1,6 +1,5 @@
 package eu.tutorials.gooddeedproject.models
 
-// This is the final, correct data class
 data class UserProfile(
     val uid: String = "",
     val name: String = "",
@@ -17,7 +16,6 @@ data class UserProfile(
     val participatedEventIds: List<String> = emptyList(),
     val upcomingEventIds: List<String> = emptyList(),
 
-    // Stats are now normal properties, not TODO() blocks
     val totalHours: Int = 0,
     val eventsAttended: Int = 0,
     val ngosHelped: Int = 0

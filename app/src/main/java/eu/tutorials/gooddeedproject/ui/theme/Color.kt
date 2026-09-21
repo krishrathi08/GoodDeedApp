@@ -20,7 +20,6 @@ val ButtonTextColor = Color(0xFFFFFFFF)
 // Add this new color
 val PrimaryBlueText = Color(0xFF4A8FF7)
 
-// ... other colors
 val LightGrayBackground = Color(0xFFF7F7F7)
 val LightGraySurface = Color(0xFFF1F1F1)
 val LightGrayText = Color(0xFF999999)
