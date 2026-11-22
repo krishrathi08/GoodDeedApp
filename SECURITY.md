@@ -16,5 +16,5 @@ You should get a reply within a week.
 - Never commit `google-services.json`, `local.properties`, keystores or API keys.
   Use `app/google-services.json.example` and `local.properties.example` as templates.
 - Firestore security rules are not part of this repo. `firestore.rules.example` is only a starting point.
-- Older history contains a Firebase key and a Maps key. They are restricted or replaced by the maintainer;
+- Older history contains a Firebase key and a Maps key. They should be restricted by package name and SHA-1 or replaced;
   see `docs/FIREBASE_SETUP.md`.

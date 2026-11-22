@@ -30,3 +30,34 @@ dashboard. It is built with Jetpack Compose and Firebase.
 - See registered volunteers per event
 - Notifications when volunteers register or tag an event
 - Post updates to the community feed
+
+## Getting started
+
+**Requirements:** Android Studio (Koala or newer), JDK 17+, an emulator or device on Android 7.0+ (API 24).
+
+```
+git clone https://github.com/krishrathi08/GoodDeedApp.git
+cd GoodDeedApp
+```
+
+1. Create a Firebase project and put its `google-services.json` in `app/`.
+   See [docs/FIREBASE_SETUP.md](docs/FIREBASE_SETUP.md). For a build that only compiles, copy
+   `app/google-services.json.example` instead.
+2. Copy `local.properties.example` into `local.properties` and set `MAPS_API_KEY`.
+3. Open the project in Android Studio, let Gradle sync, and run the `app` configuration.
+
+### Configuration
+
+| Name | Where | Required | Purpose |
+|---|---|---|---|
+| `google-services.json` | `app/` (git-ignored) | Yes, to run | Firebase project config (Auth, Firestore) |
+| `MAPS_API_KEY` | `local.properties` (git-ignored) | No | Google Maps SDK for Android key. Maps are blank without it |
+| `appVersionName` | `-PappVersionName=1.2.3` or `gradle.properties` | No | Overrides `versionName` (default `1.0.0`) |
+
+### Build, test, lint
+
+```
+./gradlew testDebugUnitTest lintDebug assembleDebug
+```
+
+More in [docs/BUILD.md](docs/BUILD.md).
