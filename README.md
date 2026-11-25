@@ -61,3 +61,22 @@ cd GoodDeedApp
 ```
 
 More in [docs/BUILD.md](docs/BUILD.md).
+
+## Architecture
+
+Single `:app` module. Compose screens, ViewModels exposing `StateFlow`, Firebase Auth and Firestore as the
+backend, no DI layer. Two navigation graphs, one per user type, chosen from the `userType` field of the profile.
+
+```
+app/src/main/java/eu/tutorials/gooddeedproject/
+  auth/        AuthViewModel
+  data/        UserDataStore (Preferences DataStore)
+  signin/ signup/   entry screens
+  home/        volunteer screens and ViewModels
+  organizer/   organizer screens and ViewModel
+  models/      UserProfile, Badge
+  utils/       image and location helpers
+  ui/theme/    Material 3 theme
+```
+
+Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/FIRESTORE.md](docs/FIRESTORE.md).
