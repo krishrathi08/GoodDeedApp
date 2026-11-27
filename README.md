@@ -80,3 +80,21 @@ app/src/main/java/eu/tutorials/gooddeedproject/
 ```
 
 Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/FIRESTORE.md](docs/FIRESTORE.md).
+
+## Tech stack
+
+Kotlin, Jetpack Compose, Material 3, Navigation Compose, ViewModel + StateFlow, Firebase Authentication,
+Cloud Firestore, Maps Compose, Coil, DataStore. CI runs unit tests, Android lint and a debug build on GitHub Actions.
+
+## Roadmap
+
+See [docs/ROADMAP.md](docs/ROADMAP.md).
+
+## Contributing and security
+
+Pull requests are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md). Report vulnerabilities as described in
+[SECURITY.md](SECURITY.md).
+
+## License
+
+[MIT](LICENSE) (c) Krish Rathi
