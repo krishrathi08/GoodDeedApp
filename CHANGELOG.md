@@ -5,6 +5,10 @@ All notable changes to this project are documented here. Format based on
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-01
+
+First tagged release. Includes everything below plus the original app.
+
 ### Security
 - Maps API key moved out of `AndroidManifest.xml` into `local.properties`.
 - `google-services.json` is no longer tracked; an example file is provided.
@@ -17,4 +21,4 @@ All notable changes to this project are documented here. Format based on
 
 ### Added
 - Unit tests, Android lint config, GitHub Actions CI, Dependabot.
-- README, docs, LICENSE, SECURITY, CONTRIBUTING, issue and PR templates, CODEOWNERS.
+- README, docs (architecture, Firestore model, roadmap), LICENSE, SECURITY, CONTRIBUTING, issue and PR templates, CODEOWNERS.
