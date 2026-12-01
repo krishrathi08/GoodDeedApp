@@ -28,12 +28,12 @@ dashboard. It is built with Jetpack Compose and Firebase.
 - Separate sign-up with organization details
 - Create, edit and delete events
 - See registered volunteers per event
-- Notifications when volunteers register or tag an event
+- Notifications when a community post tags one of their events
 - Post updates to the community feed
 
 ## Getting started
 
-**Requirements:** Android Studio (Koala or newer), JDK 17+, an emulator or device on Android 7.0+ (API 24).
+**Requirements:** a recent Android Studio, JDK 17+, an emulator or device on Android 7.0+ (API 24).
 
 ```
 git clone https://github.com/krishrathi08/GoodDeedApp.git
