@@ -2,37 +2,37 @@ package eu.tutorials.gooddeedproject.utils
 
 import com.google.android.gms.maps.model.LatLng
 
-// This is the updated function with all 16 locations
-fun getLatLngForLocation(locationName: String): LatLng? {
-    return when {
-        // Old Locations
-        locationName.contains("Upper Lake", ignoreCase = true) -> LatLng(23.2532, 77.3382)
-        locationName.contains("DB City Mall", ignoreCase = true) -> LatLng(23.2330, 77.4301)
-        locationName.contains("Arera Colony", ignoreCase = true) -> LatLng(23.2111, 77.4329)
-        locationName.contains("Bhopal Railway Station", ignoreCase = true) -> LatLng(23.2672, 77.4129)
-        locationName.contains("Shahpura", ignoreCase = true) -> LatLng(23.1952, 77.4264)
-        locationName.contains("Bharat Bhavan", ignoreCase = true) -> LatLng(23.2470, 77.3925)
-        locationName.contains("T.T. Nagar Stadium", ignoreCase = true) -> LatLng(23.2383, 77.4011)
-        locationName.contains("Kolar Dam", ignoreCase = true) -> LatLng(22.9595, 77.3461)
-        locationName.contains("Hamidia Hospital", ignoreCase = true) -> LatLng(23.2642, 77.3970)
-        locationName.contains("Barkatullah University", ignoreCase = true) -> LatLng(23.2058, 77.4522)
-        locationName.contains("MP Nagar", ignoreCase = true) -> LatLng(23.2351, 77.4332)
+/**
+ * Known event locations around Bhopal. More specific names must come before shorter
+ * ones that they contain (e.g. "Shahpura Park" before "Shahpura").
+ */
+private val knownLocations: List<Pair<String, LatLng>> = listOf(
+    "Upper Lake" to LatLng(23.2532, 77.3382),
+    "DB City Mall" to LatLng(23.2330, 77.4301),
+    "Arera Colony" to LatLng(23.2111, 77.4329),
+    "Bhopal Railway Station" to LatLng(23.2672, 77.4129),
+    "Shahpura Park" to LatLng(23.2096, 77.4331),
+    "Shahpura" to LatLng(23.1952, 77.4264),
+    "Bharat Bhavan" to LatLng(23.2470, 77.3925),
+    "T.T. Nagar Stadium" to LatLng(23.2383, 77.4011),
+    "Kolar Dam" to LatLng(22.9595, 77.3461),
+    "Hamidia Hospital" to LatLng(23.2642, 77.3970),
+    "Barkatullah University" to LatLng(23.2058, 77.4522),
+    "MP Nagar" to LatLng(23.2351, 77.4332),
+    "Bhopal City Center" to LatLng(23.2361, 77.4350),
+    "New Market" to LatLng(23.2370, 77.4032),
+    "Ashoka Garden" to LatLng(23.2646, 77.4330),
+    "Sethani Ghat" to LatLng(22.7533, 77.7249),
+    "Old City, Bhopal" to LatLng(23.2591, 77.4126),
+    "Aastha Old Age Home" to LatLng(23.1994, 77.4207),
+    "District Court, Bhopal" to LatLng(23.2546, 77.4024),
+    "Rural Bhopal Outskirts" to LatLng(23.1745, 77.3314),
+    "Gauhar Mahal" to LatLng(23.2508, 77.3957),
+    "Transport Nagar" to LatLng(23.2163, 77.4475),
+    "Red Cross Hospital" to LatLng(23.2400, 77.4182),
+    "Rahat Bhopal Warehouse" to LatLng(23.2180, 77.4505),
+)
 
-        // New Locations
-        locationName.contains("Bhopal City Center", ignoreCase = true) -> LatLng(23.2361, 77.4350)
-        locationName.contains("New Market", ignoreCase = true) -> LatLng(23.2370, 77.4032)
-        locationName.contains("Ashoka Garden", ignoreCase = true) -> LatLng(23.2646, 77.4330)
-        locationName.contains("Sethani Ghat", ignoreCase = true) -> LatLng(22.7533, 77.7249)
-        locationName.contains("Old City, Bhopal", ignoreCase = true) -> LatLng(23.2591, 77.4126)
-        locationName.contains("Aastha Old Age Home", ignoreCase = true) -> LatLng(23.1994, 77.4207)
-        locationName.contains("District Court, Bhopal", ignoreCase = true) -> LatLng(23.2546, 77.4024)
-        locationName.contains("Rural Bhopal Outskirts", ignoreCase = true) -> LatLng(23.1745, 77.3314)
-        locationName.contains("Gauhar Mahal", ignoreCase = true) -> LatLng(23.2508, 77.3957)
-        locationName.contains("Transport Nagar", ignoreCase = true) -> LatLng(23.2163, 77.4475)
-        locationName.contains("Shahpura Park", ignoreCase = true) -> LatLng(23.2096, 77.4331)
-        locationName.contains("Red Cross Hospital", ignoreCase = true) -> LatLng(23.2400, 77.4182)
-        locationName.contains("Rahat Bhopal Warehouse", ignoreCase = true) -> LatLng(23.2180, 77.4505)
-
-        else -> null // Return null if a location is not found
-    }
-}
+/** Returns the coordinates of the first known place named in [locationName], or null. */
+fun getLatLngForLocation(locationName: String): LatLng? =
+    knownLocations.firstOrNull { (name, _) -> locationName.contains(name, ignoreCase = true) }?.second

@@ -1,8 +1,5 @@
 package eu.tutorials.gooddeedproject.ui.theme
 
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.darkColorScheme
-import androidx.compose.material3.lightColorScheme
 import androidx.compose.ui.graphics.Color
 
 val Purple80 = Color(0xFFD0BCFF)
@@ -23,7 +20,6 @@ val ButtonTextColor = Color(0xFFFFFFFF)
 // Add this new color
 val PrimaryBlueText = Color(0xFF4A8FF7)
 
-// ... other colors
 val LightGrayBackground = Color(0xFFF7F7F7)
 val LightGraySurface = Color(0xFFF1F1F1)
 val LightGrayText = Color(0xFF999999)

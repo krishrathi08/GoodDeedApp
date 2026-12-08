@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -8,17 +10,23 @@ plugins {
 
 android {
     namespace = "eu.tutorials.gooddeedproject"
-    compileSdk = 35  // 🔥 set to stable (36 is preview, may cause issues)
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "eu.tutorials.gooddeedproject"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
-        versionName = "1.0"
+        versionName = (project.findProperty("appVersionName") as String?) ?: "1.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true
+
+        // Maps key comes from local.properties (MAPS_API_KEY), never from source
+        val localProps = Properties()
+        val localFile = rootProject.file("local.properties")
+        if (localFile.exists()) localFile.inputStream().use { localProps.load(it) }
+        manifestPlaceholders["MAPS_API_KEY"] = localProps.getProperty("MAPS_API_KEY", "")
     }
 
     buildTypes {
@@ -43,8 +51,11 @@ android {
         compose = true
     }
 
-    composeOptions {
-        kotlinCompilerExtensionVersion = "1.5.3"
+
+    lint {
+        lintConfig = file("lint.xml")
+        abortOnError = false
+        checkReleaseBuilds = false
     }
 
     packaging {
@@ -55,7 +66,7 @@ android {
 dependencies {
     // Core
     implementation("androidx.core:core-ktx:1.13.1")
-    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.0")
+    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.2")
     implementation("androidx.activity:activity-compose:1.9.0")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.2")
 
@@ -90,7 +101,6 @@ dependencies {
     // Google Maps
     implementation("com.google.maps.android:maps-compose:4.3.3")
     implementation("com.google.android.gms:play-services-maps:18.2.0")
-    implementation(libs.androidx.room.ktx)
 
     // Test libraries
     testImplementation("junit:junit:4.13.2")

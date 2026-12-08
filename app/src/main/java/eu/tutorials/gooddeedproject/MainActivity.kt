@@ -1,7 +1,6 @@
 package eu.tutorials.gooddeedproject
 
 import android.os.Bundle
-import android.util.Log
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.layout.Box
@@ -16,7 +15,7 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.yourpackage.signup.SignUpScreen
+import eu.tutorials.gooddeedproject.signup.SignUpScreen
 import eu.tutorials.gooddeedproject.auth.AuthViewModel
 import eu.tutorials.gooddeedproject.home.MainScreen
 import eu.tutorials.gooddeedproject.organizer.MainOrganizerScreen
@@ -28,10 +27,6 @@ import eu.tutorials.gooddeedproject.signup.OrganizerSignUpScreenStep2
 import eu.tutorials.gooddeedproject.signup.UserSignUpScreenStep1
 import eu.tutorials.gooddeedproject.signup.UserSignUpScreenStep2
 import eu.tutorials.gooddeedproject.ui.theme.GoodDeedProjectTheme
-
-enum class UserType {
-    USER, ORGANIZER, UNKNOWN, LOADING
-}
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

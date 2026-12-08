@@ -12,7 +12,6 @@ import com.google.firebase.firestore.ktx.firestore
 import com.google.firebase.firestore.ktx.toObject
 import com.google.firebase.ktx.Firebase
 import com.google.firebase.storage.ktx.storage
-import eu.tutorials.gooddeedproject.R
 import eu.tutorials.gooddeedproject.organizer.OrganizerViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -116,7 +115,6 @@ class CommunityViewModel() : ViewModel() {
                     db.runBatch { batch ->
                         // Use FieldValue.increment to safely handle multiple likes at once
                         batch.update(postRef, "likes", newLikeCount)
-                        // TODO: You would also save which users liked which post here
                     }
 
                     // Return the updated state for the UI to show immediately

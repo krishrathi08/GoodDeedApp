@@ -1,0 +1,3 @@
+# Copy to local.properties (git-ignored). sdk.dir is written by Android Studio.
+# sdk.dir=C\:\Users\you\AppData\Local\Android\Sdk
+MAPS_API_KEY=your-google-maps-android-key

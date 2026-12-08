@@ -1,6 +1,5 @@
 package eu.tutorials.gooddeedproject.home
 
-import androidx.annotation.DrawableRes
 import android.os.Parcelable
 import kotlinx.parcelize.Parcelize
 

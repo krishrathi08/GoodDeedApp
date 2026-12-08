@@ -1,6 +1,8 @@
 *.iml
 .gradle
 /local.properties
+local.properties
+!local.properties.example
 /.idea/caches
 /.idea/libraries
 /.idea/modules.xml
@@ -9,7 +11,20 @@
 /.idea/assetWizardSettings.xml
 .DS_Store
 /build
+*/build/
 /captures
 .externalNativeBuild
 .cxx
-local.properties
+.kotlin/
+*.jks
+*.keystore
+key.properties
+*.apk
+*.aab
+*.log
+.env
+.idea/
+app/.idea/
+
+# Firebase config (copy app/google-services.json.example)
+app/google-services.json

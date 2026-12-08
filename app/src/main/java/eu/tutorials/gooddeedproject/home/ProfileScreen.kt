@@ -9,7 +9,6 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material.icons.filled.Create
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material3.*
@@ -24,7 +23,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
@@ -37,7 +35,6 @@ import coil.compose.AsyncImage
 import eu.tutorials.gooddeedproject.R
 import eu.tutorials.gooddeedproject.models.Badge
 import eu.tutorials.gooddeedproject.models.UserProfile
-import eu.tutorials.gooddeedproject.ui.theme.BlueButtonColor
 import eu.tutorials.gooddeedproject.ui.theme.PrimaryBlueText
 import java.text.SimpleDateFormat
 import java.util.*

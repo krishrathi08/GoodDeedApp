@@ -1,4 +1,4 @@
-package com.yourpackage.signup
+package eu.tutorials.gooddeedproject.signup
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.*
@@ -14,7 +14,6 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import eu.tutorials.gooddeedproject.ui.theme.AppBackgroundColor
 import eu.tutorials.gooddeedproject.ui.theme.BlueButtonColor
 import eu.tutorials.gooddeedproject.ui.theme.ButtonTextColor
 import eu.tutorials.gooddeedproject.ui.theme.OrangeButtonColor

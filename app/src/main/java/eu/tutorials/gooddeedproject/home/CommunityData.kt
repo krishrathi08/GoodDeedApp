@@ -1,6 +1,5 @@
 package eu.tutorials.gooddeedproject.home
 
-import androidx.annotation.DrawableRes
 
 enum class PostType {
     USER, NGO

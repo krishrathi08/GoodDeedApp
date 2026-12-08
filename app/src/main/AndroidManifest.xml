@@ -8,7 +8,7 @@
 
     <application
         android:name=".GoodDeedApplication"
-        android:allowBackup="true"
+        android:allowBackup="false"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
         android:icon="@mipmap/ic_launcher"
@@ -30,7 +30,7 @@
 
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="AIzaSyCWYjgzYtsHAdqY5JvbdLkQDgxnsx_tyCo" />
+            android:value="${MAPS_API_KEY}" />
     </application>
 
 </manifest>
